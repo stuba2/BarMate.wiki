@@ -8,4 +8,27 @@ BarMate is an interactive cocktail building experience. We help aspiring mixolog
 * Users that are logged out are directed to the home page.
 
 ### Recipes
-*
+* Users can view recipes, even if they don't have the required ingredients on hand
+* Users can create new recipes
+* Users can edit their recipes
+* Users can delete their recipes
+
+### Ingredients
+* Users can view ingredients
+* Users can 
+
+### Bars
+* Users can view their bar
+* Users can add ingredients to their bar
+* Users can remove ingredients to their bar
+
+### Comments
+* Users can view all comments on a recipe
+* Users can create comments on a recipe
+* Users can edit their own comments
+* Users can delete their own comments
+ 
+### Toasts
+* Users can view all Toasts on a recipe
+* Users can Toast a recipe
+* Users can un-Toast a recipe
