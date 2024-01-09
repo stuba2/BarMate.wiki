@@ -14,8 +14,8 @@ BarMate is an interactive cocktail building experience. We help aspiring mixolog
 * Users can delete their recipes
 
 ### Ingredients
-* Users can view ingredients
-* Users can 
+* Users can view existing ingredients
+* Users can create new ingredients
 
 ### Bars
 * Users can view their bar
