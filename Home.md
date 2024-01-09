@@ -1,6 +1,6 @@
 # Welcome to the BarMate wiki!
 
-## [MVP List]()
+## [MVP List](https://github.com/stuba2/BarMate/wiki/MVP-List)
 List of features needed for the minimum viable product (MVP)
 ## [React Components]()
 List of React components used to render the website 
