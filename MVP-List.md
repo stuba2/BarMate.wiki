@@ -3,7 +3,7 @@ BarMate is an interactive cocktail building experience. We help aspiring mixolog
 
 ### New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
-* Users can use a demo account to log in and add ingredients to their bar, create new cocktails, or comment on/toast existing cocktails.
+* Users can use a demo account to log in and add ingredients to their bar, create new cocktails, or review/toast existing cocktails.
 * Logged in users are directed to the home page to _________________________.
 * Users that are logged out are directed to the home page.
 
@@ -22,11 +22,11 @@ BarMate is an interactive cocktail building experience. We help aspiring mixolog
 * Users can add ingredients to their bar
 * Users can remove ingredients to their bar
 
-### Comments
-* Users can view all comments on a recipe
-* Users can create comments on a recipe
-* Users can edit their own comments
-* Users can delete their own comments
+### Reviews
+* Users can view all reviews on a recipe
+* Users can create reviews on a recipe
+* Users can edit their own reviews
+* Users can delete their own reviews
  
 ### Toasts
 * Users can view all Toasts on a recipe
