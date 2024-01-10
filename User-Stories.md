@@ -13,11 +13,11 @@
 * As a user, I want to add available ingredients to my bar, so I can keep my bar as accurate as possible.
 * As a user, I want to to remove ingredients from my bar, in the event I run out of a given ingredient or are working with a different set of ingredients.
 
-### Comments
-* As a user, I want to view all comments on a recipe, so that I can see what other users think of a cocktail.
-* As a user, I want to create comments on a recipe, so that I can join in on the conversation.
-* As a user, I want to to update or delete my comments on a recipe, so that I can correct mistakes or remove irrelevant comments.
-* As a user, I want comments to be sorted in descending order, so I can see the most recent comments first. 
+### Reviews
+* As a user, I want to view all reviews on a recipe, so that I can see what other users think of a cocktail.
+* As a user, I want to create review on a recipe, so that I can join in on the conversation.
+* As a user, I want to to update or delete my review on a recipe, so that I can correct mistakes or remove irrelevant information.
+* As a user, I want reviews to be sorted in descending order, so I can see the most recent reviews first. 
 
 ### Toasts
 * As a user, I want the ability to toast a recipe that I enjoy, to indicate to other users that I approve of it.
