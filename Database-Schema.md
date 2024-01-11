@@ -31,7 +31,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| name | string(64) | not null |
+| name | string(64) | not null, unique |
 
 # reviews 
 
