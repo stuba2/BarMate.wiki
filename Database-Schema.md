@@ -10,9 +10,9 @@
 | email | string(255) | not null, unique |
 | hashedPassword | string(255) | not null |
 | dob | timestamp | not null |
-| barId | int | not null |
+| bar_id | int | not null |
 
-* `barId` references `barIngredients` table
+* `bar_id` references `bar ingredients` table
 
 # recipes
 
@@ -22,9 +22,9 @@
 | name | string(64) | not null, unique |
 | description | text(1000) | |
 | instructions | text(2000) | not null |
-| userId | int | not null |
+| user_id | int | not null |
 
-* `userId` references `users` table
+* `user_id` references `users` table
 
 # ingredients
 
@@ -38,65 +38,65 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| reviewText | string(1000) | not null |
+| review_text | string(1000) | not null |
 | rating | int | not null |
-| userId | int | not null |
-| recipeId | int | not null |
+| user_id | int | not null |
+| recipe_id | int | not null |
 
-* `userId` references `users` table
-* `recipeId` references `recipes` table
+* `user_id` references `users` table
+* `recipe_id` references `recipes` table
 
 # toasts
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| userId | int | not null |
-| recipeId | int | not null |
+| user_id | int | not null |
+| recipe_id | int | not null |
 
-* `userId` references `users` table
-* `recipeId` references `recipes` table
+* `user_id` references `users` table
+* `recipe_id` references `recipes` table
 
-# barIngredients 
+# bar ingredients 
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| ingredientId | int | not null |
-| userId | int | not null |
+| ingredient_id | int | not null |
+| user_id | int | not null |
 
-* `ingredientId` references `ingredients` table
-* `userId` references `users` table
+* `ingredient_id` references `ingredients` table
+* `user_id` references `users` table
 
-# recipeIngredients 
+# recipe ingredients 
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
 | amount | decimal(4,2) | not null |
 | unit | enum | not null |
-| recipeId | int | not null |
-| ingredientId | int | not null |
+| recipe_id | int | not null |
+| ingredient_id | int | not null |
 
 * `recipeId` references `recipes` table
-* `ingredientId` references `ingredients` table
+* `ingredient_id` references `ingredients` table
 
-# recipeImages 
+# recipe images 
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| recipeId | int | not null |
+| recipe_id | int | not null |
 | url | string(255) | not null |
 
-* `recipeId` references `recipes` table
+* `recipe_id` references `recipes` table
 
-# ingredientImages
+# ingredient images
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| ingredientId | int | not null |
+| ingredient_id | int | not null |
 | url | string(255) | not null |
 
 * `ingredientId` references `ingredients` table
